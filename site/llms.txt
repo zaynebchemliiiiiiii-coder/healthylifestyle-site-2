@@ -1,0 +1,14 @@
+# Healthy Lifestyle
+
+> Boutique en ligne dédiée à une alimentation saine et équilibrée : produits sans gluten, produits sans sucre et conseils nutritionnels.
+
+## Pages principales
+- [Accueil](https://healthylifestyle-site-2-site.vercel.app/)
+- [Catalogue produits](https://healthylifestyle-site-2-site.vercel.app/produits.html)
+- [À propos](https://healthylifestyle-site-2-site.vercel.app/a-propos.html)
+- [Contact](https://healthylifestyle-site-2-site.vercel.app/contact.html)
+
+## Catégories
+- [Conseils](https://healthylifestyle-site-2-site.vercel.app/categorie-conseils.html)
+- [Sans gluten](https://healthylifestyle-site-2-site.vercel.app/categorie-sans-gluten.html)
+- [Sans sucre](https://healthylifestyle-site-2-site.vercel.app/categorie-sans-sucre.html)
